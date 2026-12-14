@@ -9,7 +9,7 @@
    "name": "瓜子",
    "type": 3,
    "api": "https://clun.top/py/guazi.py",
-   "searchable": 0,
+   "searchable": 1,
    "filterable": 0,
    "changeable": 0
   },
