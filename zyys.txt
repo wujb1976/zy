@@ -1,1 +1,73 @@
-
+{
+ "spider":"",
+ "sites": [
+ {
+   "key": "酷我音乐",
+   "name": "酷我音乐",
+   "type": 3,
+   "api": "https://xy.183933.xyz/php/kuwo.php/provide/vod",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+ {
+   "key": "咪咕音乐",
+   "name": "咪咕音乐",
+   "type": 3,
+   "api": "https://xy.183933.xyz/php/miguyy.php/provide/vod",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+ {
+   "key": "非凡影视",
+   "name": "非凡|影视",
+   "type": 3,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+  {
+   "key": "非凡影视",
+   "name": "非凡|影视",
+   "type": 3,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+{
+   "key": "雲飛影视",
+   "name": "雲飛影视",
+   "type": 3,
+   "api": "http://cj.lziapi.com/api.php/provide/vod/",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+  {
+   "key": "闪电影视",
+   "name": "闪电影视",
+   "type": 3,
+   "api": "https://xsd.sdzyapi.com/api.php/provide/vod/from/sdm3u8/at/json/",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+  {
+   "key": "牛牛影视",
+   "name": "牛牛影视",
+   "type": 3,
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json"
+  }
+    ],
+ "lives": [
+  {
+    "key": "live",
+   "name": "api",
+   "type": 0,
+   "url": "https://gh-proxy.com/https://github.com/wujb1976/api/blob/main/output/live_ipv4.txt"
+  }
+ ]
+}
