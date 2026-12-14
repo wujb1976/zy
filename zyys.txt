@@ -10,8 +10,8 @@
    "type": 3,
    "api": "https://clun.top/py/guazi.py",
    "searchable": 1,
-   "filterable": 0,
-   "changeable": 0
+   "filterable": 1,
+   "changeable": 1
   },
 
     {
@@ -19,9 +19,9 @@
       "name": "奇优影视",
       "type": 3,
       "api": "https://clun.top/py/qiyoudy.py",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
        
     {
