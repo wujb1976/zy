@@ -1,1 +1,96 @@
 
+
+
+{
+  "spider":"./jar/custom_spider.jar;md5;2608f471a7eeaf86e6e34a18e5576b2d",
+  "sites": [
+      {
+   "key": "guazi",
+   "name": "瓜子",
+   "type": 3,
+   "api": "https://clun.top/py/guazi.py",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+
+    {
+      "key": "qiyou",
+      "name": "奇优影视",
+      "type": 3,
+      "api": "https://clun.top/py/qiyoudy.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+       
+    {
+      "key": "hongniu",
+      "name": "红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "liangzi",
+      "name": "量子",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yinghua",
+      "name": "樱花",
+      "type": 1,
+      "api": "https://api.apiyhzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+],
+  "lives": [
+      {
+      "key": "live",
+      "name": "kakaxi-1",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://github.com/kakaxi-1/IPTV/blob/main/iptv.txt"
+    },
+ 
+    {
+      "key": "live",
+      "name": "dongliTV接口内置",
+      "type": 0,
+      "url": "https://ds65.tv1288.xyz"
+    },
+ 
+  {
+      "key": "live",
+      "name": "小马接口内置",
+      "type": 0,
+      "url": "https://z.szyyds.cn/iptv"
+    },
+    {
+      "key": "live",
+      "name": "hj",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://github.com/wujb1976/zy/blob/main/hj.txt"
+    }
+    
+  ],
+  "parses": [
+    {
+      "name": "解析",
+      "type": 3,
+      "url": "https://bd.jx.cn/?url="
+    },
+    {
+      "name": "解析",
+      "type": 3,
+      "url": "http://api.aikantv.cc/?url="
+    }
+  ]
+}
