@@ -182,7 +182,6 @@
       "quickSearch": 0,
       "filterable": 0
     },
-    
    {
      "key": "haohua",
       "name": "豪华",
@@ -244,29 +243,42 @@
   "name":"奇珍异兽[js]",
   "type":3,
   "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
-  "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/奇珍异兽.js"},
-        {"key":"drpy_js_优酷",
-         "name":"优酷[js]",
-         "type":3,
-         "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
-         "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/优酷.js"},
-        {"key":"drpy_js_腾云驾雾",
-         "name":"腾云驾雾[js]",
-         "type":3,
-         "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
-         "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/腾云驾雾.js"},
-        {"key":"drpy_js_百忙无果",
-         "name":"百忙无果[js]",
-         "type":3,
-         "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
-         "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/百忙无果.js"},
+  "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/奇珍异兽.js"
+ },       
+   {"key":"drpy_js_优酷",
+    "name":"优酷[js]",
+    "type":3,
+    "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
+    "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/优酷.js"
+   },
+    {"key":"drpy_js_腾云驾雾",
+     "name":"腾云驾雾[js]",
+     "type":3,
+     "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
+     "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/腾云驾雾.js"
+    },
+    {"key":"drpy_js_百忙无果",
+     "name":"百忙无果[js]",
+     "type":3,
+     "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
+     "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/百忙无果.js"
+    },
     {"key":"drpy_js_金牌",
      "name":"金牌影视[js]",
      "type":3,
      "api":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/libs/drpy2.min.js",
-     "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/金牌影视.js"},
-    {"name":"🎸蜻蜓电台","key":"QTfm","type":3,"api":"csp_QTfmAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"music","jar":"https://nos.netease.com/vcloud-statistic/nrtc/6c063da6-b726-44a0-bc01-9ec657b2d72c.png"},
-     
+     "ext":"https://gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/dr_py/js/金牌影视.js"
+    },
+    {"name":"🎸蜻蜓电台",
+     "key":"QTfm",
+     "type":3,
+     "api":"csp_QTfmAmns",
+     "searchable":1,
+     "quickSearch":1,
+     "changeable":0,
+     "genre":"music",
+     "jar":"https://nos.netease.com/vcloud-statistic/nrtc/6c063da6-b726-44a0-bc01-9ec657b2d72c.png"
+    },     
   {"key":"drpy_js_DJ音乐",
    "name":"音频┃DJ音乐[js]",
    "type":3,
@@ -274,28 +286,27 @@
    "changeable":0,
    "ext":"https://gh-proxy.org/https://github.com/wujb1976/qist/blob/master/js/DJ%E9%9F%B3%E4%B9%90.js"
   },
-     {"key":"drpy_js_博看听书",
+  {"key":"drpy_js_博看听书",
    "name":"听书┃博看听书[js]",
    "type":3,
    "api":"https://gh-proxy.org/https://github.com/wujb1976/qist/blob/master/lib/drpy2.min.js",
    "changeable":0,
    "style":{"type":"rect","ratio":1},
    "ext":"https://gh-proxy.org/https://github.com/wujb1976/qist/blob/master/js/%E5%8D%9A%E7%9C%8B%E5%90%AC%E4%B9%A6.js"
-  }
-    
+  }   
   ],
 
 
 "lives": [
    {
       "key": "live",
-      "name": "hj",
+      "name": "安徽移动IPTV",
       "type": 0,
-      "url": "https://gh-proxy.org/https://github.com/wujb1976/zy/blob/main/hj.txt"
+      "url": "https://gh-proxy.org/https://github.com/wujb1976/yingyue/blob/main/anhuiyidong.m3u"
     },
     {
       "key": "live",
-      "name": "soft261018",
+      "name": "软件261018",
       "type": 0,
       "url": "https://gh-proxy.org/https://github.com/wujb1976/yingyue/blob/main/live/%E8%BD%AF%E4%BB%B620261018.txt"
     },
@@ -305,7 +316,13 @@
       "type": 0,
       "url": "https://gh-proxy.org/https://github.com/wujb1976/yingyue/blob/main/live/andxzb.txt"
     },
-   {"name":"简单","type":0,"url":"http://iptv.ruyitv.cc/m3u/tv.txt","ua": "okhttp/3.15","playerType":2},
+   {
+      "name":"简单",
+      "type":0,
+      "url":"http://iptv.ruyitv.cc/m3u/tv.txt",
+      "ua": "okhttp/3.15",
+      "playerType":2
+   },
     {
       "key": "live",
       "name": "travellinfang",
@@ -327,28 +344,29 @@
     },
     {
       "key": "live",
-      "name": "ioptu-migu",
+      "name": "wujb-worker",
       "type": 0,
-      "url": "https://gh-proxy.org/https://github.com/ioptu/migu_video/blob/main/migu.m3u"
+      "url": "https://gh-proxy.org/https://github.com/wujb1976/wujb-worker/blob/main/output/live.m3u"
     },
   {
       "key": "live",
-      "name": "dongliTV接口内置",
+      "name": "歌曲",
       "type": 0,
-      "url": "https://ds65.tv1288.xyz"
+      "url": "https://gh-proxy.org/https://github.com/wujb1976/yingyue/blob/main/gequ.txt"
     },
    {
       "key": "live",
-      "name": "wzg2内置源",
+      "name": "歌曲1",
       "type": 0,
-      "url": "https://tv6.tv1288.xyz"
+      "url": "https://gh-proxy.org/https://github.com/wujb1976/yingyue/blob/main/gequ1.txt"
     },
-  {
+    {
       "key": "live",
-      "name": "九月小小屋",
+      "name": "歌曲2",
       "type": 0,
-      "url": "https://gitee.com/szwxk/watch-television/raw/master/wxk1.m3u"
+      "url": "https://gh-proxy.org/https://github.com/wujb1976/yingyue/blob/main/gequ2.txt"
     },
+  
   {
       "key": "live",
       "name": "小马接口内置",
