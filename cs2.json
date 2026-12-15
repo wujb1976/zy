@@ -13,6 +13,15 @@
    "filterable":1,
    "changeable":1
     },
+     {
+      "key": "央视",
+      "name": "央视",
+      "type": 3,
+      "api": "./py/央视.py",
+      "searchable":1,
+   "filterable":1,
+   "changeable":1
+    },
     {
       "key": "🎬红果｜短剧",
       "name": "🎬红果｜短剧",
