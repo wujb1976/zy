@@ -31,12 +31,118 @@
   "name": "优质资源",
   "type": 1,
   "api": "https://api.yzzy-api.com/inc/apijson.php"
+},
+{
+  "key": "gszy",
+  "name": "光速资源",
+  "type": 1,
+  "api": "https://api.guangsuapi.com/api.php/provide/vod"
+},
+{
+  "key": "ryzy",
+  "name": "如意资源",
+  "type": 1,
+  "api": "https://cj.rycjapi.com/api.php/provide/vod"
+},
+{
+  "key": "jlzy",
+  "name": "巨量资源",
+  "type": 1,
+  "api": "https://api.juliang.live/api/provide/vod"
+},
+{
+  "key": "xlzy",
+  "name": "新浪资源",
+  "type": 1,
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod"
+},
+{
+  "key": "bfzy",
+  "name": "暴风资源",
+  "type": 1,
+  "api": "https://bfzyapi.com/api.php/provide/vod"
+},
+{
+  "key": "jszy",
+  "name": "极速资源",
+  "type": 1,
+  "api": "https://jszyapi.com/api.php/provide/vod"
+},
+{
+  "key": "yhzy",
+  "name": "樱花资源",
+  "type": 1,
+  "api": "https://m3u8.apiyhzy.com/api.php/provide/vod"
+},
+{
+  "key": "dytt",
+  "name": "电影天堂",
+  "type": 1,
+  "api": "http://caiji.dyttzyapi.com/api.php/provide/vod"
+},
+{
+  "key": "hnzy",
+  "name": "红牛资源",
+  "type": 1,
+  "api": "https://www.hongniuzy2.com/api.php/provide/vod"
+},
+{
+  "key": "py_fy",
+  "name": "枫叶",
+  "type": 3,
+  "api": "https://0.12yue.de5.net/5/lib/fy.py",
+  "searchable": 0,
+  "quickSearch": 0,
+  "filterable": 0
+},
+{
+  "key": "py_at",
+  "name": "爱听音乐",
+  "type": 3,
+  "api": "https://0.12yue.de5.net/5/lib/爱听音乐.py",
+  "searchable": 0,
+  "quickSearch": 0,
+  "filterable": 0
+},
+{
+  "key": "py_wlzb",
+  "name": "网络直播",
+  "type": 3,
+  "api": "https://0.12yue.de5.net/5/lib/网络直播.py",
+  "searchable": 0,
+  "quickSearch": 0,
+  "filterable": 0
+},
+{
+  "key": "py_sjts",
+  "name": "世界听书",
+  "type": 3,
+  "api": "https://oss-v1.wangmeipo.cn/236/世界听书.py",
+  "searchable": 0,
+  "quickSearch": 0,
+  "filterable": 0
+},
+{
+  "key": "py_blzb",
+  "name": "哔哩直播",
+  "type": 3,
+  "api": "https://0.12yue.de5.net/5/lib/哔哩直播.py",
+  "searchable": 0,
+  "quickSearch": 0,
+  "filterable": 0
 }
+
+
 ],
 
 "parses": [],
 "hosts": [],
-"lives": [],
+"lives": [
+{
+"name": "九月小小屋",
+ "url": "https://gitee.com/szwxk/watch-television/raw/master/wxk1.m3u"
+}
+],
 "rules": [],
 "doh": [
 	{
